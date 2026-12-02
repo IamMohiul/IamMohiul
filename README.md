@@ -73,6 +73,11 @@ Senior Network Engineer based in **Chattogram, Bangladesh** 🇧🇩, who also b
 ![VLAN](https://img.shields.io/badge/VLAN_%26_IP_Design-555555?style=flat)
 ![CCTV](https://img.shields.io/badge/Hikvision_CCTV-E1251B?style=flat)
 
+**🖥️ Systems & Virtualization**<br>
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0zIDUuNWw3LjUtMXY3SDN6TTExLjUgNC40TDIxIDN2OC41aC05LjV6TTMgMTIuNWg3LjV2N0wzIDE4LjV6TTExLjUgMTIuNUgyMVYyMWwtOS41LTEuNHoiLz48L3N2Zz4%3D)
+![Active Directory](https://img.shields.io/badge/Active_Directory-003E92?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik05IDJoNnY1aC0ydjNoN3Y1aDJ2NmgtNnYtNmgydi0zaC02djNoMnY2SDh2LTZoMnYtM0g2djNoMnY2SDJ2LTZoMnYtNWg3VjdIOXoiLz48L3N2Zz4%3D)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white)
+
 **⚙️ Automation & Scripting**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
