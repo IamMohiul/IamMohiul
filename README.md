@@ -21,7 +21,7 @@
 
 Senior Network Engineer based in **Chattogram, Bangladesh** 🇧🇩, who also builds the tools I wish I had.
 
-- 🔭 **Senior Network Engineer** at **Global Tech Information Systems**: designing and deploying enterprise networks with Cisco switching, Sophos firewalls and MikroTik wireless.
+- 🔭 **Senior Network Engineer** at **Global Tech Information Systems**: designing and deploying enterprise networks with Cisco switching, Fortinet & Sophos firewalls, MikroTik & Cambium wireless, and Zabbix monitoring.
 - 🏢 **Founder of [Seomatix LLC](https://seomatix.com)**: SEO services and Android apps.
 - 📱 I build **Android apps in Kotlin + Jetpack Compose**: a network toolkit for engineers, an Islamic daily-life app, and a Bengali money tracker.
 - 🌱 **Currently learning:** Network Automation (Python, Ansible), NetBox as source of truth, Network Security.
@@ -62,8 +62,11 @@ Senior Network Engineer based in **Chattogram, Bangladesh** 🇧🇩, who also b
 
 **🌐 Networking & Security**<br>
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet_FortiGate-EE3124?style=flat&logo=fortinet&logoColor=white)
 ![Sophos](https://img.shields.io/badge/Sophos_Firewall-005BC8?style=flat&logo=sophos&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat&logo=mikrotik&logoColor=white)
+![Cambium](https://img.shields.io/badge/Cambium_Networks-0086C9?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAxOGEyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6bS00LjItMi44IDEuNCAxLjRhNCA0IDAgMCAxIDUuNiAwbDEuNC0xLjRhNiA2IDAgMCAwLTguNCAwek00LjkgMTIuM2wxLjQgMS40YTggOCAwIDAgMSAxMS40IDBsMS40LTEuNGExMCAxMCAwIDAgMC0xNC4yIDB6TTIgOS40bDEuNCAxLjRhMTIgMTIgMCAwIDEgMTcuMiAwTDIyIDkuNGExNCAxNCAwIDAgMC0yMCAweiIvPjwvc3ZnPg%3D%3D)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGQ9Ik01IDRoMTR2M0w5LjUgMTdIMTl2M0g1di0zbDkuNS0xMEg1eiIvPjwvc3ZnPg%3D%3D)
 ![NetBox](https://img.shields.io/badge/NetBox-00BFA5?style=flat&logo=netbox&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
